@@ -29,7 +29,6 @@ O sistema mantem fatos dinamicos em memoria durante a execucao (quem esta com qu
 ## Estrutura de Pastas
 
 ```text
-biblioteca_prolog/
   src/
     main.pl        % menu principal / fluxo
     kb.pl          % fatos fixos + fatos dinamicos
@@ -37,4 +36,3 @@ biblioteca_prolog/
     ui.pl          % interface (perguntas e assert das respostas)
     explain.pl     % explicacao do raciocinio / trilha das regras
   README.md
-"# biblioteca-prolog-sistema-especialista" 
