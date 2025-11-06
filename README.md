@@ -36,3 +36,34 @@ O sistema mantem fatos dinamicos em memoria durante a execucao (quem esta com qu
     ui.pl          % interface (perguntas e assert das respostas)
     explain.pl     % explicacao do raciocinio / trilha das regras
   README.md
+```
+
+## Como Clonar e Executar
+
+### 1) Clonar o repositório
+```bash
+git clone https://github.com/JeanKoerich/biblioteca-prolog-sistema-especialista.git
+cd biblioteca-prolog-sistema-especialista
+```
+### 2) Abrir no SWI-Prolog
+> É necessário ter o **SWI-Prolog** instalado.
+
+- **Windows:** abra o Prompt/PowerShell dentro da pasta do projeto.  
+- **Linux/macOS:** use o terminal normalmente.
+
+Inicie o REPL do Prolog:
+```bash
+swipl
+```
+
+### 3) Carregar o sistema e iniciar
+No prompt do Prolog:
+```prolog
+?- ['src/main.pl'].
+?- start.
+```
+
+> Dicas rápidas:
+> - Quando solicitado, digite a **ação** como texto: `alugar.` ou `devolver.`  
+> - Informe o **nome do usuário entre aspas**: `"Jean".`  
+> - Para listar empréstimos atuais, escolha a opção `2` no menu.
